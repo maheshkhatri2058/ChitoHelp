@@ -1,0 +1,114 @@
+Account & Login Issues
+
+If a user is unable to log in to their account, they should reset their password using the Forgot Password option.
+An email containing a reset link will be sent to the registered email address.
+If the user still cannot access their account, they should contact support with their registered email ID.
+
+Payment & Refund Policy
+
+Users can pay using UPI, Debit Card, Credit Card, Net Banking, or Wallets.
+If a payment fails but the amount is deducted, it will be auto-refunded within 3–5 business days.
+If the refund does not arrive, users can raise a support ticket with their transaction ID.
+
+Refunds are issued only when:
+
+The service was not delivered
+
+The user was charged twice
+
+The user cancels the service within 24 hours
+
+ Course Enrollment Queries
+
+A user becomes successfully enrolled in a course after completing the payment.
+Enrollment confirmation emails may take up to 10 minutes to arrive.
+If the course is not visible in their dashboard, users should refresh the page or log out and log in again.
+
+If still not visible:
+
+It might be a mapping delay
+
+The user should share payment ID for manual enrollment
+
+ Technical Issues
+
+If a user faces website issues such as:
+
+Page not loading
+
+Dashboard not opening
+
+Content not visible
+
+Error codes like 500, 404, 403
+
+They should clear browser cache, switch networks, or try another device.
+Most issues are caused by:
+
+Poor internet connection
+
+Browser cache
+
+Outdated browser
+
+Password Reset
+
+Users can reset their password using:
+
+Email OTP
+
+Mobile OTP
+
+Security questions
+
+If none of these work, admin support will reset their password manually after verifying their identity.
+
+Ticket Categories
+
+Support tickets can belong to:
+
+Account Issues
+
+Payment Issues
+
+Technical Issues
+
+Course Enrollment
+
+General Inquiry
+
+High-priority tickets include:
+
+Failed payments
+
+Login not working
+
+Content not accessible
+
+Duplicate charges
+
+Email & Notification Problems
+
+If the user does not receive emails:
+
+Check spam folder
+
+Check if email address is correct
+
+Check network issues
+
+Emails can take up to 15 minutes to reflect.
+
+OTP Problems
+
+If OTP is not received:
+
+Wait at least 60 seconds
+
+Check network connection
+
+Ensure the phone number is correct
+
+Restart the device
+
+If still not received, support can trigger a manual OTP.
