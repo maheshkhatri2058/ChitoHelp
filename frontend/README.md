@@ -1,16 +1,96 @@
-# React + Vite
+# 📌 **ChitoHelp – AI-Powered Enquiry & Ticketing Chatbot System**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ChitoHelp is an intelligent chatbot system designed to handle student enquiries, provide instant responses from a custom knowledge base, and automatically generate support tickets when the answer is not available.
+The system ensures fast resolution, admin/employee assignment, and full backend–frontend integration.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 **Features**
 
-## React Compiler
+### 🔹 **1. Smart Chatbot (RAG-Powered / Knowledge Base Driven)**
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+* Answers user queries using a local knowledge base.
+* Retrieves the most relevant information using embeddings or keyword matching.
+* If the chatbot cannot answer → it automatically creates a **support ticket**.
 
-## Expanding the ESLint configuration
+### 🔹 **2. Automated Ticketing System**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Generates tickets for unresolved queries.
+* Tickets include: user ID, query, status, assigned employee, and priority.
+* Users can track ticket status from their dashboard.
+
+### 🔹 **3. Admin Dashboard**
+
+* View all tickets in the system.
+* Assign tickets to employees.
+* Update statuses (Pending → In Progress → Resolved).
+* Manage knowledge base files (optional future feature).
+
+### 🔹 **4. Employee Dashboard**
+
+* Employees can view only **their assigned tickets**.
+* Update ticket progress or resolution.
+* Add notes for communication.
+
+### 🔹 **5. Authentication System**
+
+* Login for Admin, Employee, and Users using JWT.
+* Role-based protected routes.
+* Secure password storage with bcrypt.
+
+### 🔹 **6. Knowledge Base Folder Integration**
+
+* Multiple `.txt` files stored in backend.
+* Chatbot reads and searches content to generate responses.
+* Super easy to update content—just edit text files.
+
+---
+
+## 🏗️ **Tech Stack**
+
+### **Frontend**
+
+* React.js / Next.js
+* Tailwind CSS
+### **Backend**
+
+* Node.js
+* Express.js
+* JWT Authentication
+* Bcrypt for hashing
+* MongoDB / Mongoose
+
+### **AI / Chatbot**
+
+* Custom RAG System
+* Local Knowledge Base Reader
+* Text File Parsing
+* Intelligent Ticket Generator
+
+
+## ⚙️ **How ChitoHelp Works (Workflow)**
+
+1. User enters a query.
+2. Chatbot checks the knowledge base for an answer.
+3. If answer found → returns it immediately.
+4. If answer NOT found → chatbot creates a ticket.
+5. Admin reviews ticket and assigns to an employee.
+6. Employee resolves issue and updates ticket status.
+7. User gets notified of progress and resolution.
+
+---
+
+## 🙌 **Future Enhancements**
+
+* Admin can edit knowledge base files from dashboard.
+* AI-based automatic ticket assignment.
+* Email/SMS notifications for ticket updates.
+* Dashboard analytics for admin.
+* Multi-language chatbot responses.
+
+
+
+🔥 A **README with images and diagrams**
+🔥 A version specially written for **GitHub trending style**
+
+Just tell me!
