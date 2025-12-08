@@ -8,7 +8,7 @@ export default function EmployeeDashboard() {
   const token = localStorage.getItem("token");
   const navigate = useNavigate();
 
-  // Fetch assigned tickets
+  // Fetching the ticket assigned to particular employee
   useEffect(() => {
     const name = localStorage.getItem("name");
     if (name) setEmployeeName(name);
@@ -21,7 +21,7 @@ export default function EmployeeDashboard() {
       .catch((err) => console.log(err));
   }, []);
 
-  // Update ticket status
+  // Update ticket  current assigned ticket status
   const updateStatus = async (ticketId, newStatus) => {
     const res = await fetch(
       `http://localhost:4000/api/employee/tickets/${ticketId}/status`,

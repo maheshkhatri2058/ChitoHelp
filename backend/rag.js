@@ -17,6 +17,7 @@ const CHAT_MODEL = process.env.GROQ_CHAT_MODEL || "llama-3.1-8b-instant";
 
 //RAG Settings:
 const TOP_K = Number(process.env.TOP_K || 5);
+
 // LOWER threshold for reliable matches
 const THRESHOLD = Number(process.env.RAG_THRESHOLD || 0.15);
 
@@ -53,7 +54,7 @@ export async function getRAGAnswer(question) {
     resp?.data?.[0]?.embedding;
 
   if (!queryVec) {
-    console.log("❌ No queryVec — embedding extraction failed!");
+    console.log("No queryVec — embedding extraction failed!");
     return { found: false };
   }
 
@@ -76,7 +77,7 @@ export async function getRAGAnswer(question) {
 
   // 3️⃣ If similarity too low → no answer
   if (best.score < THRESHOLD) {
-    console.log("❌ Score below threshold → using Ticket");
+    console.log("Score below threshold → using Ticket");
     return { found: false };
   }
 

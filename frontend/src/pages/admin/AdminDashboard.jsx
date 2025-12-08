@@ -1,6 +1,6 @@
 import { useState } from "react";
 import AdminSidebar from "./AdminSidebar";
-import EmployeesView from "./EmployeesView";
+import EmployeesView from "./Employeesview";
 import TicketsView from "./TicketsView";
 
 export default function AdminDashboard() {
