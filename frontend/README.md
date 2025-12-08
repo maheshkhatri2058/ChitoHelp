@@ -78,19 +78,3 @@ The system ensures fast resolution, admin/employee assignment, and full backend�
 6. Employee resolves issue and updates ticket status.
 7. User gets notified of progress and resolution.
 
----
-
-## 🙌 **Future Enhancements**
-
-* Admin can edit knowledge base files from dashboard.
-* AI-based automatic ticket assignment.
-* Email/SMS notifications for ticket updates.
-* Dashboard analytics for admin.
-* Multi-language chatbot responses.
-
-
-
-🔥 A **README with images and diagrams**
-🔥 A version specially written for **GitHub trending style**
-
-Just tell me!
