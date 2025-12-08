@@ -1,10 +1,6 @@
 # 📌 **ChitoHelp – AI-Powered Enquiry & Ticketing Chatbot System**
-
 ChitoHelp is an intelligent chatbot system designed to handle student enquiries, provide instant responses from a custom knowledge base, and automatically generate support tickets when the answer is not available.
 The system ensures fast resolution, admin/employee assignment, and full backend–frontend integration.
-
----
-
 ## 🚀 **Features**
 
 ### 🔹 **1. Smart Chatbot (RAG-Powered / Knowledge Base Driven)**
