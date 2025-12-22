@@ -1,0 +1,4 @@
+Payment failures can occur due to poor internet connectivity or bank server issues.
+If the amount is deducted but the transaction fails, the amount is usually refunded within 3 to 5 working days.
+Users should avoid refreshing the page during payment processing.
+If the refund is not received within the expected time, the user should raise a support ticket.

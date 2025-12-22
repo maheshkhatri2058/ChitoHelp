@@ -34,7 +34,7 @@ This keeps repeated queries automated while still allowing human intervention fo
 ## 🏗️ Tech Stack
 
 **Frontend**
-- React.js / Next.js  
+- React.js
 - Tailwind CSS  
 
 

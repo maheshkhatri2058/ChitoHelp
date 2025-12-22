@@ -35,7 +35,7 @@ export default function UserDashboard() {
 
         <div className="flex items-center gap-4">
           <span className="text-slate-700 font-medium">
-            Hi, {user || "User"} 👋
+            Hi, {user || "User"} 
           </span>
 
           <button

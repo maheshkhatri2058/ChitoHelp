@@ -57,7 +57,7 @@ export default function EmployeeDashboard() {
 
         <div className="flex items-center gap-4">
           <span className="text-slate-700 font-medium">
-            Welcome, {employeeName || "Employee"} 👋
+            Welcome, {employeeName || "Employee"} 
           </span>
 
           <button

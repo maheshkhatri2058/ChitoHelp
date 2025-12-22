@@ -1,0 +1,12 @@
+Users may face login issues due to incorrect email or password.
+
+Ensure that the registered email address is entered correctly.
+Passwords are case-sensitive, so check the Caps Lock key.
+If the user has forgotten the password, they should use the "Forgot Password" option.
+After multiple failed login attempts, the account may be temporarily blocked.
+In such cases, the user should wait for some time or contact support.
+If a user forgets their password, they can reset it using the "Forgot Password" option.
+A password reset link will be sent to the registered email address.
+The link is valid for a limited time for security reasons.
+Users should create a strong password containing letters, numbers, and special characters.
+If the reset email is not received, the user should check the spam folder.

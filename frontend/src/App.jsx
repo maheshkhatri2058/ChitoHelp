@@ -5,7 +5,6 @@ import Home from './pages/Home'
 import AdminDashboard from "./pages/admin/AdminDashboard";
 import EmployeeDashboard from "./pages/employee/EmployeeDashboard";
 import UserDashboard from "./pages/user/UserDashboard";
-import UserProfile from "./pages/user/UserProfile";
 import ProtectedRoute from "./components/ProtectedRoute";
 
 export default function App() {
@@ -13,9 +12,8 @@ export default function App() {
     <BrowserRouter>
       <Routes>
       <Route path="/" element={<Home/>}/>
-        {/* LOGIN */}
-        <Route path="/login" element={<Login />} />
-        <Route path="/signup" element={<Signup />} />
+      <Route path="/login" element={<Login />} />
+      <Route path="/signup" element={<Signup />} />
 
 
         {/* ADMIN */}

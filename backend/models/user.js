@@ -11,6 +11,4 @@ const userSchema = new mongoose.Schema({
     default: null
   }
 });
-
-// FIX: prevents OverwriteModelError
 export default mongoose.models.User || mongoose.model("User", userSchema);

@@ -1,6 +1,8 @@
 import express from "express";
 import User from "../models/user.js";
 import Ticket from "../models/Ticket.js";
+import { requireAuth, requireRole } from "../middleware/auth.js";
+
 
 const router = express.Router();
 
@@ -32,6 +34,25 @@ router.put("/tickets/:id/assign", async (req, res) => {
   );
 
   res.json(updated);
+});
+router.get("/stats", requireAuth, requireRole("admin"), async (req, res) => {
+  try {
+    const totalUsers = await User.countDocuments({ role: "user" });
+    const totalEmployees = await User.countDocuments({ role: "employee" });
+    const totalTickets = await Ticket.countDocuments();
+    const openTickets = await Ticket.countDocuments({ status: "open" });
+
+    res.json({
+      users: totalUsers,
+      employees: totalEmployees,
+      tickets: totalTickets,
+      openTickets: openTickets
+    });
+
+  } catch (err) {
+    console.log(err);
+    res.status(500).json({ message: "Error fetching stats" });
+  }
 });
 
 export default router;

@@ -62,6 +62,7 @@ export default function Signup() {
             <FiMail className="text-slate-500 mr-2" />
             <input
               type="email"
+              required
               placeholder="Enter your email"
               className="w-full bg-transparent outline-none text-slate-700"
               value={email}

@@ -1,7 +1,7 @@
 import jwt from "jsonwebtoken";
 import User from "../models/user.js";
 
-// Verify token
+// Verify the tkns
 export const requireAuth = async (req, res, next) => {
   try {
     const authHeader = req.headers.authorization;
@@ -16,7 +16,7 @@ export const requireAuth = async (req, res, next) => {
 
     const decoded = jwt.verify(token, process.env.JWT_SECRET);
 
-    // attach user to request
+    //attach user to  the request
     req.user = await User.findById(decoded.id);
 
     if (!req.user)
@@ -29,7 +29,7 @@ export const requireAuth = async (req, res, next) => {
   }
 };
 
-// Check role
+//Check role of an users
 export const requireRole = (role) => {
   return (req, res, next) => {
     if (req.user.role !== role)

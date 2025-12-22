@@ -22,7 +22,7 @@ export default function ChatWindow({ onClose }) {
     setInput("");
 
     // Get REAL logged-in MongoDB user ID
-    const userId = localStorage.getItem("userId");  // IMPORTANT
+    const userId = localStorage.getItem("userId"); 
 
     try {
       const res = await fetch("http://localhost:4000/api/chat", {
@@ -64,7 +64,7 @@ export default function ChatWindow({ onClose }) {
 
       {/* Header */}
       <div className="p-3 bg-blue-600 text-white flex justify-between items-center">
-        <h2 className="font-bold">Chat Assistant</h2>
+        <h2 className="font-bold">ChitoHelp</h2>
         <button onClick={onClose}>✖</button>
       </div>
 
